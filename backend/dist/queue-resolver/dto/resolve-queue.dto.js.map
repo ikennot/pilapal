@@ -1,0 +1,1 @@
+{"version":3,"file":"resolve-queue.dto.js","sourceRoot":"","sources":["../../../src/queue-resolver/dto/resolve-queue.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,qDAAkE;AAElE,MAAa,eAAe;IAI1B,SAAS,CAAS;CACnB;AALD,0CAKC;AADC;IAHC,IAAA,0BAAQ,GAAE;IACV,IAAA,4BAAU,EAAC,EAAE,OAAO,EAAE,8BAA8B,EAAE,CAAC;IACvD,IAAA,2BAAS,EAAC,CAAC,EAAE,EAAE,OAAO,EAAE,gDAAgD,EAAE,CAAC;;kDAC1D"}
